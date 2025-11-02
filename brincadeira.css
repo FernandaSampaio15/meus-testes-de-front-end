@@ -1,0 +1,64 @@
+@charset "UTF-8";
+
+h1 {
+    text-align: center;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    display: inline;
+    padding: 70px;
+}
+
+nav{
+    position: relative;
+    text-align: center;
+    margin: 300px;
+}
+
+#um{
+    color: black;
+    background-color: #dddd;
+}
+
+#dois{
+    color: black;
+    background-color: green;
+}
+
+#dois:hover{
+    background-color: red;
+}
+
+#tres{
+    background-color: #dddd;
+    color: green;
+}
+
+
+
+
+
+/*
+nav#menu{
+    display: block;
+}
+
+nav#menu ul {
+    list-style: none;
+    text-transform: uppercase;
+    position: absolute;
+    top: -20px;
+    left: 1055px;
+}
+
+nav#menu li{
+    display: inline-block;
+    background-color: #838383dd;
+    padding: 10px;
+    margin: 2px;
+    transition: background-color 1s;
+}
